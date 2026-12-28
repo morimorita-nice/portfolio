@@ -105,4 +105,27 @@ addEventListener("hashchange", show);
 show();
 </script>
 </body>
+
+<script>
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const io = new IntersectionObserver(entries => {
+    entries.filter(e => e.isIntersecting).forEach((e, i) => {
+      io.unobserve(e.target);
+      e.target.style.opacity = "";
+      e.target.animate(
+        [{opacity:0, transform:"translateY(16px)"}, {opacity:1, transform:"none"}],
+        {duration:600, delay:i*80, easing:"cubic-bezier(.2,.7,.2,1)", fill:"backwards"});
+    });
+  });
+  document.querySelectorAll("h1,h2,h3~*,h3,section>p,nav").forEach(el => {
+    if (el.parentElement.closest("ul")) return;
+    el.style.opacity = 0;
+    io.observe(el);
+  });
+  document.querySelectorAll("nav a").forEach(a =>
+    a.addEventListener("pointerdown", () =>
+      a.animate([{scale:1}, {scale:.96}, {scale:1}], 250)));
+}
+</script>
+
 </html>
