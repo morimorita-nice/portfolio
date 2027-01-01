@@ -1,10 +1,9 @@
 <!doctype html>
-<html lang="ja">
-<head>
+<html lang="ja"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ポートフォリオ｜エンジニア × クリエイター</title>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&amp;display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f9fc;--fg:#172033;--sub:#566078;--e:#2457e6;--c:#d93a6a;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#121826;--fg:#eef1f8;--sub:#a8b1c6;--e:#7da0ff;--c:#ff7da4}}
@@ -27,7 +26,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <body>
 <main>
 <section id="top">
-<h1>開発も、<br>創作も。</h1>
+<h1>開発と創作を基盤に、<br>「楽しい」生き方をつくる。</h1>
 <p>【名前】｜エンジニアとクリエイター、それぞれの経験と多様なスキルを持っています。必要に応じて組み合わせて使えます。</p>
 <nav><a class="e" href="#engineer">エンジニア</a><a class="c" href="#creator">クリエイター</a></nav>
 <h2>3つの強み</h2>
@@ -49,7 +48,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <h2>連絡先</h2>
 <p>【応募用メールアドレス】</p>
 </section>
-<section id="engineer" hidden>
+<section id="engineer" hidden="">
 <p><a href="#top">トップに戻る</a></p>
 <h1>エンジニア</h1>
 <p>Webエンジニア歴10年。サーバーサイドを中心に、設計から開発、運用、フロントまで担当してきました。</p>
@@ -59,11 +58,11 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <h2>個人開発</h2>
 <article class="e"><h3>絵本おすすめ診断サイト</h3><p>子供についての質問に答えると絵本をおすすめするサービス。サーバーを借りて公開し、Amazonアソシエイトと連携。</p><p><small>PHP / MySQL / GitHub Actions</small></p><a href="https://kids-book-shindan.mugimoru.com">サイトを開く</a></article>
 <h2>技術</h2>
-<article class="e"><h3>指導できる</h3><table><tr><th>PHP</th><td>9年</td></tr></table></article>
-<article class="e"><h3>開発・運用を一人で完結できる</h3><table><tr><th>Git</th><td>9.5年</td></tr><tr><th>MySQL（テーブル設計）</th><td>6.5年</td></tr><tr><th>Laravel</th><td>4年</td></tr><tr><th>HTML</th><td>4年</td></tr><tr><th>Redis</th><td>1年</td></tr></table></article>
+<article class="e"><h3>指導できる</h3><table><tbody><tr><th>PHP</th><td>9年</td></tr></tbody></table></article>
+<article class="e"><h3>開発・運用を一人で完結できる</h3><table><tbody><tr><th>Git</th><td>9.5年</td></tr><tr><th>MySQL（テーブル設計）</th><td>6.5年</td></tr><tr><th>Laravel</th><td>4年</td></tr><tr><th>HTML</th><td>4年</td></tr><tr><th>Redis</th><td>1年</td></tr></tbody></table></article>
 <article class="e"><h3>開発・運用の経験あり</h3><p>Linux、JavaScript、CSS、AWS、Docker、nginx、Apache、シェルスクリプト</p></article>
 </section>
-<section id="creator" hidden>
+<section id="creator" hidden="">
 <p><a href="#top">トップに戻る</a></p>
 <h1>クリエイター</h1>
 <p>企画の発想から、撮影、編集、音楽、デザインまで手を動かしてつくります。</p>
@@ -81,9 +80,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 </main>
 <script>
 // ここにYouTubeの動画ID（URLの v= の後ろ）とタイトルを追加
-const videos = [
-  // {id:"xxxxxxxxxxx", title:"イベントムービー"},
-];
+const videos = [];
 const box = document.getElementById("videos");
 if (!videos.length) box.textContent = "（動画は準備中）";
 for (const v of videos) {
@@ -112,5 +109,6 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     a.animate([{scale:1},{scale:.96},{scale:1}],250)));
 }
 </script>
-</body>
-</html>
+
+
+</body></html>
