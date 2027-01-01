@@ -61,13 +61,13 @@ $("load").onclick = async () => {
       area.rows = Math.min(6, Math.ceil(area.value.length / 20) || 1);
       fields.push({node, area, before: area.value});
     }
-    add("h2", "動画（1行に「URL タイトル」）");
+    add("h2", "動画（1行に「URL｜タイトル｜担当」）");
     videoBox = add("textarea", "");
     videoBox.rows = 5;
     const code = (videoScript()?.textContent.match(/const videos = \[[\s\S]*?\];/) || [""])[0]
       .replace(/^\s*\/\/.*$/gm, "");
-    videoBox.value = [...code.matchAll(/id"?\s*:\s*"([^"]*)"\s*,\s*"?title"?\s*:\s*"([^"]*)"/g)]
-      .map(m => "https://youtu.be/" + m[1] + " " + m[2]).join("\n");
+    videoBox.value = [...code.matchAll(/id"?\s*:\s*"([^"]*)"\s*,\s*"?title"?\s*:\s*"([^"]*)"(?:\s*,\s*"?role"?\s*:\s*"([^"]*)")?/g)]
+      .map(m => "https://youtu.be/" + m[1] + "｜" + m[2] + "｜" + (m[3] || "")).join("\n");
     $("save").hidden = false;
     say("読み込みました。直したら下の「保存する」を押してください。");
   } catch (e) { say("読み込めませんでした（" + e.message + "）。トークンを確認してください。"); }
@@ -76,10 +76,10 @@ $("load").onclick = async () => {
 $("save").onclick = async () => {
   try {
     const videos = videoBox.value.split("\n").filter(l => l.trim()).map(line => {
-      const [url, ...title] = line.trim().split(/\s+/);
+      const [url, title, role] = line.split(/[|｜]/).map(t => t.trim());
       const m = url.match(/(?:youtu\.be\/|v=|shorts\/|live\/)([\w-]{11})/);
       if (!m) throw new Error("動画URLを確認してください: " + url);
-      return {id: m[1], title: title.join(" ") || "動画"};
+      return {id: m[1], title: title || "動画", role: role || ""};
     });
     for (const f of fields)
       if (f.area.value !== f.before) { f.node.textContent = f.area.value; f.before = f.area.value; }

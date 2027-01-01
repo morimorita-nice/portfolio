@@ -88,7 +88,9 @@ for (const v of videos) {
   const f = document.createElement("iframe");
   f.className = "video"; f.title = v.title; f.allowFullscreen = true;
   f.src = "https://www.youtube-nocookie.com/embed/" + v.id;
-  box.append(f);
+  const h = document.createElement("h3"); h.textContent = v.title;
+  const p = document.createElement("p"); p.textContent = v.role ? "担当：" + v.role : "";
+  box.append(h, f, p);
 }
 function show(){
   const id = ["engineer","creator"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "top";
