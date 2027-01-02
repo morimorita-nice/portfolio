@@ -61,12 +61,12 @@ $("load").onclick = async () => {
       area.rows = Math.min(6, Math.ceil(area.value.length / 20) || 1);
       fields.push({node, area, before: area.value});
     }
-    add("h2", "動画（URL｜タイトル｜担当｜場所）場所は空欄・企画・診断・サイト");
+    add("h2", "動画（URL｜タイトル｜担当｜場所）場所は空欄・企画・診断・サイト・音楽");
     videoBox = add("textarea", "");
     videoBox.rows = 5;
     let list = [];
     try { list = JSON.parse(videoScript().textContent.match(/const videos = (\[[\s\S]*?\]);/)[1]); } catch {}
-    const names = {birthday:"企画", shindan:"診断", closed:"サイト"};
+    const names = {birthday:"企画", shindan:"診断", closed:"サイト", music:"音楽"};
     videoBox.value = list.map(v => ["https://youtu.be/" + v.id, v.title, v.role || "", names[v.slot] || ""].join("｜")).join("\n");
     $("save").hidden = false;
     say("読み込みました。直したら下の「保存する」を押してください。");
@@ -79,7 +79,7 @@ $("save").onclick = async () => {
       const [url, title, role, place] = line.split(/[|｜]/).map(t => t.trim());
       const m = url.match(/(?:youtu\.be\/|v=|shorts\/|live\/)([\w-]{11})/);
       if (!m) throw new Error("動画URLを確認してください: " + url);
-      return {id: m[1], title: title || "動画", role: role || "", slot: {"企画":"birthday","診断":"shindan","サイト":"closed"}[place] || ""};
+      return {id: m[1], title: title || "動画", role: role || "", slot: {"企画":"birthday","診断":"shindan","サイト":"closed","音楽":"music"}[place] || ""};
     });
     for (const f of fields)
       if (f.area.value !== f.before) { f.node.textContent = f.area.value; f.before = f.area.value; }

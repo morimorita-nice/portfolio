@@ -28,10 +28,11 @@ nav a{font-weight:700;text-align:center;padding:26px 6px;border-radius:16px;back
 small,summary{color:var(--sub)}
 table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{text-align:right;font-weight:700}th,td{border-bottom:1px solid #8883;padding:6px 0}
 .shot{margin:8px 0;aspect-ratio:16/9;border-radius:10px;background:#8882;display:grid;overflow:hidden}.shot:empty::after{content:"画像準備中";place-self:center;color:var(--sub)}.shot img{width:100%;height:100%;object-fit:cover}
+.sheet>summary{cursor:pointer;margin:12px 0;padding:14px;border:2px solid var(--e);border-radius:12px;text-align:center;font-weight:700;color:var(--e)}
 </style>
 </head>
 <body>
-<header><a href="#top">トップ</a><a class="e" href="#engineer">エンジニア</a><a class="c" href="#creator">クリエイティブ</a></header>
+<header><a class="e" href="#engineer">エンジニアリング</a><a class="c" href="#creator">クリエイティブ</a></header>
 <main>
 <section id="top">
 <h1>開発と創作を基盤に<br>「楽しい」生き方をつくる。</h1>
@@ -58,10 +59,10 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <p>東京都江東区</p>
 </section>
 <section id="engineer" hidden="">
-<h1>エンジニア</h1>
+<h1>エンジニアリング</h1>
 <p>Webエンジニア歴10年。サーバーサイドを中心に、設計から開発、運用、フロント、サーバー運用まで担当してきました。</p>
 <h2>作品</h2>
-<article class="e"><h3>開発していたサイト（現在はクローズ）</h3><p>当時の画面を録画したものです。</p><div id="v-closed"></div></article>
+<article class="e"><h3>DAWNのサイト（現在はクローズ）</h3><p>開発したサイトです。当時の画面を録画で紹介します。</p><div id="v-closed"></div></article>
 <article class="e"><h3>アーティストの誕生日企画用サイト</h3><figure class="shot"><img src="images/birthday.jpg" alt="バースデー企画サイトの画面" onerror="this.remove()"></figure><p>アーティストの好きな曲を9曲選んで投稿できるサイトを、AIを活用して作成・公開。</p><ul><li>調査：中国では日本以上に人気があることを把握。また、本家のブランディングを参考にしデザインモチーフを選別。</li><li>工夫：中国語対応と同時にXを使えない地域でも参加できるよう、投稿内容をコピーして各自のSNSに投稿できる機能を追加。</li><li>結果：国外にも広まり、ユニークユーザー4,000人がアクセス。</li></ul><div id="v-birthday"></div></article>
 <article class="e"><h3>絵本おすすめ診断サイト</h3><p>子供についての質問に答えると絵本をおすすめするサービス。サーバーを借りて公開し、Amazonアソシエイトと連携。</p><p><small>PHP / MySQL / GitHub Actions</small></p><a href="https://kids-book-shindan.mugimoru.com">https://kids-book-shindan.mugimoru.com/</a><div id="v-shindan"></div></article>
 <h2>実務経験</h2>
@@ -71,25 +72,49 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <article class="e"><h3>指導経験あり</h3><table><tbody><tr><th>PHP</th><td>9年</td></tr><tr><th>Git</th><td>9年</td></tr><tr><th>MySQL（テーブル設計）</th><td>8年</td></tr><tr><th>Laravel</th><td>4年</td></tr></tbody></table></article>
 <article class="e"><h3>開発・運用を一人で完結できる</h3><table><tbody><tr><th>HTML</th><td>4年</td></tr><tr><th>Redis</th><td>1年</td></tr></tbody></table></article>
 <article class="e"><h3>開発・運用の経験あり</h3><p>Linux、JavaScript、CSS、AWS、Docker、nginx、Apache、シェルスクリプト</p></article>
+<details class="sheet"><summary>より細かいスキルシートを見る</summary>
+<p><small>A：指導経験あり／B：開発・運用を一人で完結／C：開発・運用の経験あり／D：触れた経験あり／E：学習経験あり</small></p>
+<article class="e"><h3>言語</h3><table><tbody><tr><th>PHP</th><td>9年・A</td></tr><tr><th>PHP5</th><td>0.5年・C</td></tr><tr><th>HTML</th><td>4年・B</td></tr><tr><th>CSS</th><td>4年・C</td></tr><tr><th>JavaScript</th><td>4年・C</td></tr><tr><th>Ruby</th><td>0.5年・E</td></tr><tr><th>Python</th><td>0.5年・E</td></tr><tr><th>Java</th><td>0.5年・E</td></tr></tbody></table></article>
+<article class="e"><h3>ライブラリ/FW</h3><table><tbody><tr><th>Laravel</th><td>4年・A</td></tr><tr><th>Ruby on Rails</th><td>0.5年・E</td></tr><tr><th>Jupyter</th><td>0.5年・E</td></tr><tr><th>NumPy</th><td>0.5年・E</td></tr><tr><th>pandas</th><td>0.5年・E</td></tr></tbody></table></article>
+<article class="e"><h3>DB/周辺ツール</h3><table><tbody><tr><th>MySQL</th><td>8年・A</td></tr><tr><th>Redash</th><td>3年・B</td></tr><tr><th>BigQuery</th><td>0.5年・D</td></tr><tr><th>Aerospike</th><td>1年・D</td></tr></tbody></table></article>
+<article class="e"><h3>監視システム</h3><table><tbody><tr><th>Prometheus</th><td>0.5年・E</td></tr><tr><th>Grafana</th><td>1年・D</td></tr><tr><th>Mackerel</th><td>1年・D</td></tr><tr><th>New Relic</th><td>2年・C</td></tr></tbody></table></article>
+<article class="e"><h3>クラウド</h3><table><tbody><tr><th>IDCF</th><td>2.5年・C</td></tr><tr><th>GCP</th><td>1年・D</td></tr><tr><th>AWS</th><td>4年・C</td></tr><tr><th>TreasureData</th><td>2年・C</td></tr></tbody></table></article>
+<article class="e"><h3>アプリケーション</h3><table><tbody><tr><th>Redis</th><td>1年・B</td></tr><tr><th>Apache</th><td>3年・C</td></tr><tr><th>Memcached</th><td>1年・D</td></tr><tr><th>Memcache</th><td>1年・D</td></tr><tr><th>nginx</th><td>3年・C</td></tr><tr><th>Jenkins</th><td>1年・D</td></tr></tbody></table></article>
+<article class="e"><h3>開発環境</h3><table><tbody><tr><th>Git</th><td>9年・A</td></tr><tr><th>Bitbucket</th><td>3.5年・B</td></tr><tr><th>Vagrant</th><td>1年・C</td></tr><tr><th>Docker</th><td>4年・C</td></tr><tr><th>Tomcat</th><td>0.5年・D</td></tr></tbody></table></article>
+<article class="e"><h3>シェル・OS</h3><table><tbody><tr><th>bash</th><td>1年・C</td></tr><tr><th>シェルスクリプト</th><td>3年・C</td></tr><tr><th>Linux</th><td>4.5年・C</td></tr></tbody></table></article>
+<article class="e"><h3>開発プロセス</h3><table><tbody><tr><th>GitHub</th><td>2年・D</td></tr><tr><th>MVC</th><td>6.5年・C</td></tr></tbody></table></article>
+<article class="e"><h3>ビジネスツールほか</h3><table><tbody><tr><th>Excel</th><td>9年・B</td></tr><tr><th>Word</th><td>7年・C</td></tr><tr><th>Slack</th><td>6.5年・A</td></tr><tr><th>Chatwork</th><td>4年・A</td></tr><tr><th>Backlog</th><td>5.5年・A</td></tr></tbody></table></article>
+</details>
+<p><a href="#top">トップに戻る</a></p>
 </section>
 <section id="creator" hidden="">
-<h1>クリエイター</h1>
+<h1>クリエイティブ</h1>
 <p>企画の発想から、撮影、動画編集、3DCG、音楽、デザインまで、未経験のジャンルでも幅広くチャレンジをしてきました。</p>
 <h2>映像</h2>
 <article class="c"><h3>映像作品</h3><p>Blenderと一眼レフの映像を使って制作。</p><div id="videos"></div></article>
-<article class="c"><h3>YouTubeチャンネル運営</h3><ul><li>ディレクションと編集を担当</li><li>編集した動画は50本以上</li></ul></article>
 <h2>音楽</h2>
-<article class="c"><h3>作曲（DTM）</h3><ul><li>作曲歴10年、約20曲を制作</li><li>会社イベントのBGMも担当</li></ul></article>
+<article class="c"><h3>作曲（DTM）</h3><ul><li>作曲歴10年、約20曲を制作</li><li>会社イベントのBGMも担当</li></ul><div id="v-music"></div></article>
+<h2>YouTube運営</h2>
+<article class="c"><h3>チャンネル運営</h3><ul><li>ディレクションと編集を担当</li><li>編集した動画は50本以上</li><li>YouTube運営時にWixでメンバー紹介サイトを作成</li></ul></article>
+<article class="c"><h3>ブランディング</h3><p>作曲家としての自身の活動を含め、XとYouTubeで複数のチャンネルのブランディングと運営を経験。</p></article>
+<h2>イベント企画・運営</h2>
+<article class="c"><h3>ライブ企画（発起人・リーダー）</h3><p>自ら企画を立ち上げ、会場の手配、出演者の募集、タイムテーブル作成などを担い、開催。来場者は約100人。</p></article>
+<article class="c"><h3>ダンスイベント（大学時代）</h3><p>企画幹部として開催に携わり、音響とVJも担当。来場者は400人。</p></article>
 <h2>漫画・Web制作</h2>
 <article class="c"><h3>Web漫画の運営</h3><figure class="shot"><img src="images/manga.jpg" alt="Web漫画" onerror="this.remove()"></figure><p>イラストレーターとのユニットでWeb漫画を約30話連載。バックナンバーやキャラクター紹介のためWordPressサイトを運営。</p></article>
 <article class="c"><h3>エステサロンのホームページ制作</h3><figure class="shot"><img src="images/salon.jpg" alt="エステサロンのサイト" onerror="this.remove()"></figure><p>話し合いを重ねてブランディングと文章を決め、コンサルティングの形でWordPressサイトを制作。</p></article>
-<h2>デザイン・発信</h2>
-<article class="c"><h3>Web・紙・ブランディング</h3><figure class="shot"><img src="images/freepaper.jpg" alt="フリーペーパー" onerror="this.remove()"></figure><ul><li>YouTube運営時にWixでメンバー紹介サイトを作成</li><li>フリーペーパーを制作し、都内のヴィレッジヴァンガードやライブハウスで配布</li><li>Xを含むブランディング</li><li>色彩検定2級</li></ul></article>
+<h2>デザイン</h2>
+<article class="c"><h3>ロゴデザイン</h3><p>知人が会社を立ち上げる際に、ロゴのデザインを担当。</p></article>
+<article class="c"><h3>フリーペーパー制作</h3><figure class="shot"><img src="images/freepaper.jpg" alt="フリーペーパー" onerror="this.remove()"></figure><p>アポ取り、インタビュー、執筆、デザインまで担当。制作したフリーペーパーは、都内のヴィレッジヴァンガードやライブハウスで配布。</p></article>
+<h2>ツール</h2>
+<article class="c"><h3>人に教えられる</h3><p>Premiere Pro、Final Cut Pro X、Studio One（DTM）</p></article>
+<article class="c"><h3>業務利用経験あり</h3><p>Illustrator、Photoshop、After Effects、Blender</p></article>
+<p><a href="#top">トップに戻る</a></p>
 </section>
 </main>
 <script>
 // ここにYouTubeの動画ID（URLの v= の後ろ）とタイトルを追加
-const videos = [{"id":"_95wSvUiXjc","title":"クレイアニメ（アーティストの誕生日企画用）","role":"自主制作","slot":""},{"id":"pq7HtI3L2ho","title":"オリジナル曲『春一番がそれを乾かした』","role":"企画・作曲・動画","slot":""},{"id":"n92rM5s1ZPU","title":"サイトの画面録画","role":"開発","slot":""}];
+const videos = [{"id": "_95wSvUiXjc", "title": "クレイアニメ（アーティストの誕生日企画用）", "role": "自主制作", "slot": ""}, {"id": "pq7HtI3L2ho", "title": "オリジナル曲『春一番がそれを乾かした』", "role": "企画・作曲・動画", "slot": "music"}, {"id": "n92rM5s1ZPU", "title": "DAWNのサイトの画面録画", "role": "開発", "slot": "closed"}];
 const box = document.getElementById("videos");
 if (!videos.some(v => !v.slot)) box.textContent = "（動画は準備中）";
 for (const v of videos) {
