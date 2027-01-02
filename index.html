@@ -50,7 +50,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 <h2>学歴・資格</h2>
 <p>弘前大学 理工学部物理科学科 卒業、同大学院（物理学専攻）修了</p>
 <p>高校理科専修免許、統計検定2級、色彩検定2級、ITパスポート</p>
-<h2>佐々木祥佳という人物</h2>
+<h2>人物像</h2>
 <p>MBTI：INFJ<br>ストレングスファインダー：着想、内省、戦略性、親密性、成長促進<br>趣味：音楽、作曲、ゲーム、謎解き、Youtube鑑賞</p>
 <h2>連絡先</h2>
 <p>akiyoshi.sasaki.0@gmail.com</p>
@@ -89,7 +89,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:400}td{
 </main>
 <script>
 // ここにYouTubeの動画ID（URLの v= の後ろ）とタイトルを追加
-const videos = [{"id":"_95wSvUiXjc","title":"クレイアニメ（アーティストの誕生日企画用）","role":"自主制作"},{"id":"pq7HtI3L2ho","title":"オリジナル曲『春一番がそれを乾かした』","role":"企画・作曲・動画"},{"id":"n92rM5s1ZPU","title":"サイトの画面録画","role":"開発"}];
+const videos = [{"id":"_95wSvUiXjc","title":"クレイアニメ（アーティストの誕生日企画用）","role":"自主制作","slot":""},{"id":"pq7HtI3L2ho","title":"オリジナル曲『春一番がそれを乾かした』","role":"企画・作曲・動画","slot":""},{"id":"n92rM5s1ZPU","title":"サイトの画面録画","role":"開発","slot":""}];
 const box = document.getElementById("videos");
 if (!videos.some(v => !v.slot)) box.textContent = "（動画は準備中）";
 for (const v of videos) {
@@ -123,6 +123,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     a.animate([{scale:1},{scale:.96},{scale:1}],250)));
 }
 </script>
+
 
 
 </body></html>
